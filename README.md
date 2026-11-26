@@ -26,8 +26,8 @@
 </p>
 
 <p align="center">
-  <a href="https://niyomugaboetiene.vercel.app">
-    https://niyomugaboetiene.vercel.app
+  <a href="http://kairos-ai-web.vercel.app">
+    http://kairos-ai-web.vercel.app
   </a>
 </p>
 

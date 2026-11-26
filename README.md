@@ -296,7 +296,7 @@ not be used as the sole basis for important decisions.
 <h2 align="center">NIYOMUGABO Etiene</h2>
 
 <p align="center">
-  Student | Software Developer | Machine Learning Enthusiast
+  Software Developer | Machine Learning Enthusiast
 </p>
 
 <p align="center">
